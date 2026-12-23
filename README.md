@@ -17,9 +17,9 @@ npm run build      # type-check, then build to dist/
 npm run preview    # serve the built site from dist/
 ```
 
-`dist/` is a plain static site with relative paths, live at **https://clucy.csdv.in**.
+`dist/` is a plain static site with relative paths, live at **https://clucy.si**.
 
-- **Now: GitHub Pages.** Every push to `main` builds and publishes the site (`.github/workflows/deploy-pages.yml`). The domain is set in `public/CNAME`.
+- **Now: GitHub Pages.** Every push to `main` builds and publishes the site (`.github/workflows/deploy-pages.yml`). The domain is set in the repo's Settings → Pages; `public/CNAME` records it. The old address, `clucy.csdv.in`, redirects here.
 - **Later: AWS** (private S3 bucket behind CloudFront), once S3 is allowed in the AWS account: `AWS_PROFILE=csdv npm run deploy:aws`.
 
 Setup, DNS records and permissions for both: [docs/hosting.md](docs/hosting.md).

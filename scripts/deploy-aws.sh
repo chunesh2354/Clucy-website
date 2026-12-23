@@ -5,7 +5,7 @@
 #   AWS_PROFILE=csdv ./scripts/deploy-aws.sh
 #
 # Settings (environment variables, with defaults):
-#   SITE_DOMAIN   clucy.csdv.in            the public address
+#   SITE_DOMAIN   clucy.si                 the public address
 #   SITE_BUCKET   clucy-website-csdv-in    S3 bucket that holds the files (private)
 #   SITE_REGION   ap-south-1               bucket region
 #   SKIP_BUILD    unset                    set to 1 to upload the existing dist/
@@ -14,7 +14,7 @@
 # Until it is ISSUED, the site is published on its cloudfront.net address only; run the script again once it is.
 set -euo pipefail
 
-SITE_DOMAIN="${SITE_DOMAIN:-clucy.csdv.in}"
+SITE_DOMAIN="${SITE_DOMAIN:-clucy.si}"
 SITE_BUCKET="${SITE_BUCKET:-clucy-website-csdv-in}"
 SITE_REGION="${SITE_REGION:-ap-south-1}"
 TAG="clucy-website"
@@ -148,7 +148,7 @@ aws cloudfront create-invalidation --distribution-id "$DIST_ID" --paths "/" "/in
 say "Done"
 echo "CloudFront address: https://$DIST_HOST"
 if [ -n "$CERT_ARN" ]; then
-  echo "Site: https://$SITE_DOMAIN  (DNS: CNAME ${SITE_DOMAIN%%.*} -> $DIST_HOST)"
+  echo "Site: https://$SITE_DOMAIN  (DNS: point $SITE_DOMAIN at $DIST_HOST; a root domain needs an ALIAS record)"
 else
   echo "Add the certificate's validation record in DNS, wait for it to be issued, then run this again to attach $SITE_DOMAIN."
 fi
