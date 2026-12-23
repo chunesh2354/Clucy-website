@@ -31,6 +31,9 @@ index.html                 all page copy, as real HTML (readable without 3D, by 
 public/
   favicon.svg              brand favicon (small cut of the Room)
   CNAME                    custom domain for GitHub Pages
+  sitemap.xml, robots.txt  for search engines (add new pages to the sitemap)
+  og-image.jpg             link-preview image, 1200 x 630
+  apple-touch-icon.png     home-screen icon
 src/
   main.ts                  entry: loads fonts and styles, starts the scene, wires the page behaviours
   scroll/
