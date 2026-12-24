@@ -5,6 +5,9 @@ export default defineConfig({
   base: "./",
   build: {
     target: "es2022",
+    rollupOptions: {
+      input: ["index.html", "spatial-intelligence/index.html", "ai-in-aec/index.html", "revit-and-rhino/index.html"],
+    },
     assetsInlineLimit: 0,
     chunkSizeWarningLimit: 700,
   },

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spatial intelligence in architecture, explained · Clucy</title>
+  <meta name="description" content="What spatial intelligence means in architecture: how software can read rooms, adjacency, circulation, daylight and views in a plan, and where its limits are.">
+  <meta name="theme-color" content="#15140F">
+  <link rel="canonical" href="https://clucy.si/spatial-intelligence/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Clucy">
+  <meta property="og:url" content="https://clucy.si/spatial-intelligence/">
+  <meta property="og:title" content="What spatial intelligence means in architecture">
+  <meta property="og:description" content="What spatial intelligence means in architecture: how software can read rooms, adjacency, circulation, daylight and views in a plan, and where its limits are.">
+  <meta property="og:image" content="https://clucy.si/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What spatial intelligence means in architecture", "description": "What spatial intelligence means in architecture: how software can read rooms, adjacency, circulation, daylight and views in a plan, and where its limits are.", "url": "https://clucy.si/spatial-intelligence/", "mainEntityOfPage": "https://clucy.si/spatial-intelligence/", "inLanguage": "en", "image": "https://clucy.si/og-image.jpg", "author": {"@type": "Organization", "@id": "https://clucy.si/#organization", "name": "Clucy", "url": "https://clucy.si/"}, "publisher": {"@id": "https://clucy.si/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Clucy", "item": "https://clucy.si/"}, {"@type": "ListItem", "position": 2, "name": "Spatial intelligence", "item": "https://clucy.si/spatial-intelligence/"}]}]}</script>
+</head>
+<body class="article-page">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="clucy-room" viewBox="0 0 48 48"><path d="M38 18V10H10v28h28v-8" fill="none" stroke="currentColor" stroke-width="8"/></symbol>
+    <symbol id="clucy-word" viewBox="42 -726 2770.6 876"><path fill="currentColor" d="M375.4 16Q278 16 202.7 -28.2Q127.4 -72.4 84.7 -155.1Q42 -237.8 42 -354Q42 -467.2 83.2 -550.7Q124.4 -634.2 200 -680.1Q275.6 -726 377.8 -726Q517 -726 594.3 -657.4Q671.6 -588.8 694.2 -462.4L536 -455.8Q524 -522.8 484 -560.5Q444 -598.2 377.8 -598.2Q321.2 -598.2 281.1 -567.9Q241 -537.6 219.8 -482.7Q198.6 -427.8 198.6 -354Q198.6 -279 220.4 -224.6Q242.2 -170.2 282.3 -141Q322.4 -111.8 376.6 -111.8Q448.6 -111.8 488.2 -152.5Q527.8 -193.2 538.4 -265.4L697.2 -258.8Q683 -172.2 642 -110.9Q601 -49.6 534.3 -16.8Q467.6 16 375.4 16Z M894.6 0Q829.4 0 792 -33Q754.6 -66 754.6 -139.6V-710H904.6V-155.6Q904.6 -132.4 915.8 -122.1Q927 -111.8 947.8 -111.8H983.6V0Z M1199 12Q1116.4 12 1069.5 -41.5Q1022.6 -95 1022.6 -190.8V-536H1172.6V-226.4Q1172.6 -164.4 1192 -135.7Q1211.4 -107 1252.2 -107Q1298.4 -107 1323.6 -138.5Q1348.8 -170 1348.8 -233.2V-536H1498.8V0H1362.4L1358.2 -154.4L1376.6 -150.4Q1365.4 -69.8 1320.4 -28.9Q1275.4 12 1199 12Z M1828.2 12Q1745.8 12 1684.7 -22.6Q1623.6 -57.2 1589.7 -120.3Q1555.8 -183.4 1555.8 -268Q1555.8 -352.6 1589.7 -415.2Q1623.6 -477.8 1684.7 -512.9Q1745.8 -548 1828.2 -548Q1899.4 -548 1955.6 -522.9Q2011.8 -497.8 2046.9 -451.1Q2082 -404.4 2089.8 -338.2L1935.2 -331Q1928 -381 1899.4 -406.5Q1870.8 -432 1828.2 -432Q1772 -432 1741.2 -388.8Q1710.4 -345.6 1710.4 -268Q1710.4 -189.8 1741.2 -146.6Q1772 -103.4 1828.2 -103.4Q1871.4 -103.4 1900.3 -129.5Q1929.2 -155.6 1935.2 -210.2L2089.8 -204.2Q2082.6 -138 2048.1 -89.4Q2013.6 -40.8 1957.4 -14.4Q1901.2 12 1828.2 12Z M2182.2 150V38.2H2253.4Q2279 38.2 2291.3 30.6Q2303.6 23 2310.6 4L2322.4 -26.8H2281.4L2092.8 -536H2246L2368.6 -167.2L2484.2 -536H2637.4L2431.4 50.8Q2412.8 104 2378.9 127Q2345 150 2284.2 150Z"/></symbol>
+    <symbol id="clucy-word-stop" viewBox="42 -726 2770.6 876"><path d="M2649.8 0V-153.2H2812.6V0Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="lockup" href="/" aria-label="Clucy, home">
+      <svg class="lockup-room" viewBox="0 0 48 48" aria-hidden="true"><use href="#clucy-room"/><circle class="brand-dot" cx="38" cy="24" r="4"/></svg>
+      <svg class="lockup-word" viewBox="0 0 2770.6 876" aria-hidden="true"><use href="#clucy-word"/><use class="brand-dot" href="#clucy-word-stop"/></svg>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#facts">How it works</a>
+      <a href="/#demo">Demo</a>
+      <a class="nav-cta" href="/#access">Early access</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="article-head">
+      <p class="kicker">Guide · Spatial intelligence</p>
+      <h1>What spatial intelligence means in architecture<span class="brand-dot-text">.</span></h1>
+      <p class="lead">Spatial intelligence is the ability to understand space: what is where, how it connects, and what it is like to move through it. Architects train for years to do this. Software is starting to help.</p>
+    </div>
+    <article class="article-body">
+      <h2>Two meanings of one term</h2>
+      <p>In AI research, spatial intelligence usually means systems that perceive, reason about and act in three-dimensional worlds. Fei-Fei Li, who co-founded World Labs, calls it <a href="https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence" rel="noopener">AI’s next frontier</a>.</p>
+      <p>In architecture the question is narrower and more practical. Given a plan, how does it work for the people inside it? A drawing can be geometrically perfect and still have a bedroom you can only reach through the kitchen.</p>
+
+      <h2>Reading a plan four ways</h2>
+      <p>A plan is lines on a page. The space is what the lines leave open. These four readings turn one into the other.</p>
+      <div class="figs">
+        <figure>
+          <svg viewBox="0 0 240 160" role="img" aria-label="Each room measured as a field, not just an outline."><path class="d-soft" d="M16 16H104V64H16ZM116 16H224V64H116ZM16 96H124V144H16ZM136 96H224V144H136Z"/><path class="d-wall" d="M230 70V10H10V150H230V90M10 70H50M66 70H160M176 70H230M10 90H60M76 90H180M196 90H230M110 10V70M130 90V150"/></svg>
+          <figcaption><b>Rooms</b> Each room measured as a field, not just an outline.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 240 160" role="img" aria-label="Which rooms connect, and through which doors."><path class="d-line" d="M60 40L59 75L120 80L168 75L170 40M70 120L68 85L120 80L188 85L180 120"/><g class="d-node"><circle cx="60" cy="40" r="6"/><circle cx="170" cy="40" r="6"/><circle cx="70" cy="120" r="6"/><circle cx="180" cy="120" r="6"/><circle cx="120" cy="80" r="6"/></g><path class="d-wall" d="M230 70V10H10V150H230V90M10 70H50M66 70H160M176 70H230M10 90H60M76 90H180M196 90H230M110 10V70M130 90V150"/></svg>
+          <figcaption><b>Adjacency</b> Which rooms connect, and through which doors.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 240 160" role="img" aria-label="The routes people take from the entrance."><path class="d-line" d="M236 80H58V44M168 80V44M188 80V116M68 80V116"/><circle class="d-node" cx="232" cy="80" r="5"/><path class="d-wall" d="M230 70V10H10V150H230V90M10 70H50M66 70H160M176 70H230M10 90H60M76 90H180M196 90H230M110 10V70M130 90V150"/></svg>
+          <figcaption><b>Circulation</b> The routes people take from the entrance.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 240 160" role="img" aria-label="What one person sees from where they stand."><path class="d-soft" d="M10 70H230V90H10ZM50 70L10 20V10H110V15L66 70ZM60 90L72 150H130V120L76 90ZM160 70L230 63.1V65.4L176 70ZM180 90L230 94.1V92.5L196 90Z"/><circle class="d-node" cx="58" cy="80" r="5"/><path class="d-wall" d="M230 70V10H10V150H230V90M10 70H50M66 70H160M176 70H230M10 90H60M76 90H180M196 90H230M110 10V70M130 90V150"/></svg>
+          <figcaption><b>View</b> What one person sees from where they stand.</figcaption>
+        </figure>
+      </div>
+      <p class="note">Illustrative plan. The view is drawn from the dot, through each open door.</p>
+      <p>Daylight belongs on the list too. Orientation, window size and room depth decide how far light reaches, and a plan alone won’t tell you without the section and the site.</p>
+
+      <h2>The idea is older than AI</h2>
+      <p>Researchers have measured space for decades. Bill Hillier and Julienne Hanson’s <cite>The Social Logic of Space</cite> (Cambridge University Press, 1984) set out <a href="https://en.wikipedia.org/wiki/Space_syntax" rel="noopener">space syntax</a>, which treats a layout as a network of connected spaces. Michael Benedikt popularised the <a href="https://en.wikipedia.org/wiki/Isovist" rel="noopener">isovist</a>, the area visible from a single point. The fourth drawing above is one.</p>
+      <p>What is new is having these measurements beside the model while the design is still moving, and being able to ask for them in plain words.</p>
+
+      <h2>Why a language model is not enough</h2>
+      <p>A chatbot can describe a good plan convincingly without having measured anything. Distances, door swings and sight lines have to be calculated from the geometry. The sensible split is for the language model to understand the question, and for deterministic code to do the measuring.</p>
+
+      <h2>What it cannot tell you</h2>
+      <p>Measurements describe a plan. They don’t decide whether it is right. A long route may be a flaw in a clinic and the whole point of a museum. Culture, brief, budget and taste stay with the architect.</p>
+
+      <h2>How Clucy uses it</h2>
+      <p>Clucy’s spatial layer reads rooms, adjacency, circulation, daylight and view from your own model. It uses them to answer questions and to critique a plan, and it labels any value that no rule covers as an assumption. <a href="/revit-and-rhino/">See how that works in Revit and Rhino</a>.</p>
+    </article>
+  </main>
+
+  <footer class="article-foot">
+      <nav aria-label="Guides">
+        <a href="/">Home</a>
+        <a href="/spatial-intelligence/" aria-current="page">Spatial intelligence</a>
+        <a href="/ai-in-aec/">AI in AEC</a>
+        <a href="/revit-and-rhino/">Revit and Rhino</a>
+      </nav>
+      <p>Clucy is a spatial intelligence startup in AEC, building an AI design partner for architects.</p>
+      <p>© 2026 Clucy. Clucy never certifies compliance; structural values are preliminary, engineer to confirm.</p>
+      <p>Revit is a trademark of Autodesk; Rhino and Grasshopper of Robert McNeel &amp; Associates.</p>
+  </footer>
+  <script type="module" src="/src/article.ts"></script>
+</body>
+</html>

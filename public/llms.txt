@@ -1,0 +1,28 @@
+# Clucy
+
+> Clucy is a spatial intelligence startup in AEC (architecture, engineering and construction). It is building an AI design partner for architects that works beside Revit, Rhino, Grasshopper and Illustrator.
+
+- Website: https://clucy.si/ (previously clucy.csdv.in)
+- Category: spatial intelligence, AI in AEC, architecture software
+- For: architects and architecture practices
+- Status: working prototype for Windows; early access requests open soon
+
+## What Clucy does
+
+- Reads a plan as space: rooms, adjacency, circulation, daylight and view, measured on the user's own model.
+- Gives every value a source from an approved rule, or labels it an assumption.
+- Shows each change first, and changes nothing until the architect approves. Each approved change is one undo step.
+- Builds native elements, such as Revit walls with their types and hosted doors and windows, then reads the model back and checks it again.
+
+## What Clucy does not do
+
+- It never certifies compliance with building codes.
+- Structural values are preliminary, engineer to confirm.
+
+## Pages
+
+- [Clucy](https://clucy.si/): product overview and demo
+- [What spatial intelligence means in architecture](https://clucy.si/spatial-intelligence/): a guide to reading plans as space
+- [AI in AEC](https://clucy.si/ai-in-aec/): where AI helps, and what an architect must decide
+- [How Clucy works with Revit and Rhino](https://clucy.si/revit-and-rhino/): the workflow, step by step
+- [Demo video](https://youtu.be/s0YTZqHmQUc)

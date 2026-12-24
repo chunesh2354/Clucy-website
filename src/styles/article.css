@@ -1,0 +1,220 @@
+/* Guide pages: ink head, paper body, one reading column. Flat grounds only (see docs/brand.md). */
+.article-page .site-header {
+  position: absolute;
+}
+.article-head {
+  max-width: calc(860px + 2 * var(--margin));
+  margin: 0 auto;
+  padding: 160px var(--margin) 72px;
+}
+.article-head h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  margin: 16px 0 24px;
+}
+.article-head .lead {
+  font-size: var(--t-lead);
+  line-height: 1.5;
+  color: var(--stone-on-ink);
+  max-width: 680px;
+}
+.article-page main {
+  background: var(--paper);
+}
+.article-page .article-head {
+  max-width: none;
+  background: var(--ink);
+}
+.article-head > * {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.article-page .article-head h1,
+.article-page .article-head .lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+.article-page .article-head .lead {
+  max-width: 860px;
+}
+.article-body {
+  max-width: calc(860px + 2 * var(--margin));
+  margin: 0 auto;
+  padding: 24px var(--margin) 96px;
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 28px;
+}
+.article-body > p,
+.article-body > ul,
+.article-body > ol {
+  max-width: 680px;
+  margin: 0 0 16px;
+}
+.article-body h2 {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.03em;
+  margin: 56px 0 12px;
+}
+.article-body a {
+  color: var(--ultra);
+  text-underline-offset: 3px;
+}
+.article-body :focus-visible {
+  outline-color: var(--ultra);
+}
+.article-body ul,
+.article-body ol {
+  padding-left: 22px;
+}
+.article-body li {
+  margin-bottom: 8px;
+}
+.article-body li::marker {
+  color: var(--ultra);
+  font-weight: 500;
+}
+.article-body .note {
+  color: var(--stone);
+}
+
+.figs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px var(--gutter);
+  margin: 32px 0 16px;
+}
+.figs figure {
+  margin: 0;
+}
+.figs svg {
+  display: block;
+  width: 100%;
+}
+.figs figcaption {
+  font-size: 15px;
+  line-height: 24px;
+  margin-top: 8px;
+  color: var(--stone);
+}
+.figs figcaption b {
+  color: var(--ink);
+}
+.d-wall {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-linecap: square;
+}
+.d-soft {
+  fill: var(--ultra);
+  opacity: 0.35;
+}
+.d-line {
+  fill: none;
+  stroke: var(--ultra);
+  stroke-width: 2;
+}
+.d-node {
+  fill: var(--ultra);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+.article-body table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 560px;
+  font-size: 15px;
+  line-height: 24px;
+}
+.article-body th,
+.article-body td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 16px 12px 0;
+  border-bottom: 1px solid var(--rule-on-paper);
+}
+.article-body thead th {
+  font: 500 var(--t-kicker) / 16px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ultra);
+}
+.article-body .gate::marker {
+  color: var(--amber);
+}
+
+.article-foot {
+  max-width: calc(860px + 2 * var(--margin));
+  margin: 0 auto;
+  padding: 40px var(--margin) calc(40px + env(safe-area-inset-bottom, 0px));
+  font-size: var(--t-small);
+  line-height: 20px;
+  color: var(--stone-on-ink);
+}
+.article-foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+.article-foot nav a {
+  padding: 6px 0;
+  color: var(--paper-on-ink);
+  text-underline-offset: 4px;
+}
+.article-foot nav a[aria-current] {
+  text-decoration: none;
+  color: var(--ultra-on-ink);
+}
+.article-foot p + p {
+  margin-top: 4px;
+}
+@media (max-width: 640px) {
+  .article-head {
+    padding-top: 120px;
+    padding-bottom: 48px;
+  }
+  .figs {
+    grid-template-columns: 1fr;
+  }
+
+  /* the table becomes one block per row, so both columns stay visible */
+  .article-body table {
+    min-width: 0;
+  }
+  .article-body thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  .article-body tbody tr,
+  .article-body tbody th,
+  .article-body tbody td {
+    display: block;
+  }
+  .article-body tbody tr {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule-on-paper);
+  }
+  .article-body tbody th,
+  .article-body tbody td {
+    border: 0;
+    padding: 4px 0;
+  }
+  .article-body td::before {
+    display: block;
+    font: 500 var(--t-kicker) / 16px var(--mono);
+    color: var(--ultra);
+    content: "AI can help";
+  }
+  .article-body td:last-child::before {
+    content: "A person decides";
+  }
+}

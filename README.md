@@ -28,10 +28,13 @@ Setup, DNS records and permissions for both: [docs/hosting.md](docs/hosting.md).
 
 ```
 index.html                 all page copy, as real HTML (readable without 3D, by screen readers and search)
+spatial-intelligence/, ai-in-aec/, revit-and-rhino/
+                           guide pages, one index.html each (styles: src/styles/article.css)
 public/
   favicon.svg              brand favicon (small cut of the Room)
   CNAME                    custom domain for GitHub Pages
   sitemap.xml, robots.txt  for search engines (add new pages to the sitemap)
+  llms.txt                 plain description of Clucy for AI assistants
   og-image.jpg             link-preview image, 1200 x 630
   apple-touch-icon.png     home-screen icon
 src/

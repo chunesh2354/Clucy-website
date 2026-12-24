@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AI for Revit and Rhino: how Clucy works · Clucy</title>
+  <meta name="description" content="How Clucy works beside Revit and Rhino: ask in plain words, see the plan and its sources, approve it, and get native elements you can undo in one step.">
+  <meta name="theme-color" content="#15140F">
+  <link rel="canonical" href="https://clucy.si/revit-and-rhino/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Clucy">
+  <meta property="og:url" content="https://clucy.si/revit-and-rhino/">
+  <meta property="og:title" content="How Clucy works with Revit and Rhino">
+  <meta property="og:description" content="How Clucy works beside Revit and Rhino: ask in plain words, see the plan and its sources, approve it, and get native elements you can undo in one step.">
+  <meta property="og:image" content="https://clucy.si/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How Clucy works with Revit and Rhino", "description": "How Clucy works beside Revit and Rhino: ask in plain words, see the plan and its sources, approve it, and get native elements you can undo in one step.", "url": "https://clucy.si/revit-and-rhino/", "mainEntityOfPage": "https://clucy.si/revit-and-rhino/", "inLanguage": "en", "image": "https://clucy.si/og-image.jpg", "author": {"@type": "Organization", "@id": "https://clucy.si/#organization", "name": "Clucy", "url": "https://clucy.si/"}, "publisher": {"@id": "https://clucy.si/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Clucy", "item": "https://clucy.si/"}, {"@type": "ListItem", "position": 2, "name": "Revit and Rhino", "item": "https://clucy.si/revit-and-rhino/"}]}]}</script>
+</head>
+<body class="article-page">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="clucy-room" viewBox="0 0 48 48"><path d="M38 18V10H10v28h28v-8" fill="none" stroke="currentColor" stroke-width="8"/></symbol>
+    <symbol id="clucy-word" viewBox="42 -726 2770.6 876"><path fill="currentColor" d="M375.4 16Q278 16 202.7 -28.2Q127.4 -72.4 84.7 -155.1Q42 -237.8 42 -354Q42 -467.2 83.2 -550.7Q124.4 -634.2 200 -680.1Q275.6 -726 377.8 -726Q517 -726 594.3 -657.4Q671.6 -588.8 694.2 -462.4L536 -455.8Q524 -522.8 484 -560.5Q444 -598.2 377.8 -598.2Q321.2 -598.2 281.1 -567.9Q241 -537.6 219.8 -482.7Q198.6 -427.8 198.6 -354Q198.6 -279 220.4 -224.6Q242.2 -170.2 282.3 -141Q322.4 -111.8 376.6 -111.8Q448.6 -111.8 488.2 -152.5Q527.8 -193.2 538.4 -265.4L697.2 -258.8Q683 -172.2 642 -110.9Q601 -49.6 534.3 -16.8Q467.6 16 375.4 16Z M894.6 0Q829.4 0 792 -33Q754.6 -66 754.6 -139.6V-710H904.6V-155.6Q904.6 -132.4 915.8 -122.1Q927 -111.8 947.8 -111.8H983.6V0Z M1199 12Q1116.4 12 1069.5 -41.5Q1022.6 -95 1022.6 -190.8V-536H1172.6V-226.4Q1172.6 -164.4 1192 -135.7Q1211.4 -107 1252.2 -107Q1298.4 -107 1323.6 -138.5Q1348.8 -170 1348.8 -233.2V-536H1498.8V0H1362.4L1358.2 -154.4L1376.6 -150.4Q1365.4 -69.8 1320.4 -28.9Q1275.4 12 1199 12Z M1828.2 12Q1745.8 12 1684.7 -22.6Q1623.6 -57.2 1589.7 -120.3Q1555.8 -183.4 1555.8 -268Q1555.8 -352.6 1589.7 -415.2Q1623.6 -477.8 1684.7 -512.9Q1745.8 -548 1828.2 -548Q1899.4 -548 1955.6 -522.9Q2011.8 -497.8 2046.9 -451.1Q2082 -404.4 2089.8 -338.2L1935.2 -331Q1928 -381 1899.4 -406.5Q1870.8 -432 1828.2 -432Q1772 -432 1741.2 -388.8Q1710.4 -345.6 1710.4 -268Q1710.4 -189.8 1741.2 -146.6Q1772 -103.4 1828.2 -103.4Q1871.4 -103.4 1900.3 -129.5Q1929.2 -155.6 1935.2 -210.2L2089.8 -204.2Q2082.6 -138 2048.1 -89.4Q2013.6 -40.8 1957.4 -14.4Q1901.2 12 1828.2 12Z M2182.2 150V38.2H2253.4Q2279 38.2 2291.3 30.6Q2303.6 23 2310.6 4L2322.4 -26.8H2281.4L2092.8 -536H2246L2368.6 -167.2L2484.2 -536H2637.4L2431.4 50.8Q2412.8 104 2378.9 127Q2345 150 2284.2 150Z"/></symbol>
+    <symbol id="clucy-word-stop" viewBox="42 -726 2770.6 876"><path d="M2649.8 0V-153.2H2812.6V0Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="lockup" href="/" aria-label="Clucy, home">
+      <svg class="lockup-room" viewBox="0 0 48 48" aria-hidden="true"><use href="#clucy-room"/><circle class="brand-dot" cx="38" cy="24" r="4"/></svg>
+      <svg class="lockup-word" viewBox="0 0 2770.6 876" aria-hidden="true"><use href="#clucy-word"/><use class="brand-dot" href="#clucy-word-stop"/></svg>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#facts">How it works</a>
+      <a href="/#demo">Demo</a>
+      <a class="nav-cta" href="/#access">Early access</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="article-head">
+      <p class="kicker">How it works · Revit and Rhino</p>
+      <h1>How Clucy works with Revit and Rhino<span class="brand-dot-text">.</span></h1>
+      <p class="lead">Clucy sits in a panel beside your model. You ask in plain words, it shows you the change it would make, and it builds only after you approve.</p>
+    </div>
+    <article class="article-body">
+      <h2>One request, start to finish</h2>
+      <ol class="steps">
+        <li><b>You ask.</b> For example: “Add a door between the study and the corridor.”</li>
+        <li><b>Clucy reads the model.</b> Reading changes nothing in your file.</li>
+        <li><b>It plans the change as data.</b> Rooms, walls and doors are checked against the rules before any geometry exists.</li>
+        <li class="gate"><b>It stops and shows you.</b> You see the plan, each value with its source, and every assumption.</li>
+        <li><b>You approve, and it builds.</b> Each approved change is one undo step.</li>
+        <li><b>It checks again.</b> Clucy reads the result back from the model and compares it with the plan.</li>
+      </ol>
+
+      <h2>In Revit</h2>
+      <ul>
+        <li>Answers questions about the model, its views and its sheets.</li>
+        <li>Builds native walls with their types, and hosts doors and windows in them.</li>
+        <li>Helps with documentation: sheets, tags, dimensions, schedules and PDF export.</li>
+        <li>Audits a model without changing it: warnings, empty sheets, and views that sit on no sheet.</li>
+      </ul>
+      <p>Clucy doesn’t save or synchronise your model. That stays with you.</p>
+
+      <h2>In Rhino and Grasshopper</h2>
+      <ul>
+        <li>Looks at the model and the viewport, then builds rooms and elements.</li>
+        <li>Moves, rotates, scales, copies and organises your objects, with one approval and one undo step.</li>
+        <li>Works with Grasshopper graphs, and previews them before anything is baked.</li>
+      </ul>
+
+      <h2>From Rhino to Revit</h2>
+      <p>Tagged objects and mapped layers in Rhino can become native Revit elements. Freeform shapes go across as labelled DirectShapes, so you can always tell which is which.</p>
+
+      <h2>What it won’t do</h2>
+      <ul>
+        <li>It won’t certify compliance.</li>
+        <li>It won’t replace an engineer. Structural values are preliminary, engineer to confirm.</li>
+        <li>It won’t hide a guess. If no rule covers a value, it is labelled an assumption.</li>
+      </ul>
+
+      <h2>Where it is today</h2>
+      <p>Clucy is a working prototype for Windows. Its live testing has been in Revit 2024, and it works with Rhino 8. <a href="/#demo">Watch the demo</a> to see it running, or read <a href="/spatial-intelligence/">how it reads a plan as space</a>.</p>
+    </article>
+  </main>
+
+  <footer class="article-foot">
+      <nav aria-label="Guides">
+        <a href="/">Home</a>
+        <a href="/spatial-intelligence/">Spatial intelligence</a>
+        <a href="/ai-in-aec/">AI in AEC</a>
+        <a href="/revit-and-rhino/" aria-current="page">Revit and Rhino</a>
+      </nav>
+      <p>Clucy is a spatial intelligence startup in AEC, building an AI design partner for architects.</p>
+      <p>© 2026 Clucy. Clucy never certifies compliance; structural values are preliminary, engineer to confirm.</p>
+      <p>Revit is a trademark of Autodesk; Rhino and Grasshopper of Robert McNeel &amp; Associates.</p>
+  </footer>
+  <script type="module" src="/src/article.ts"></script>
+</body>
+</html>
