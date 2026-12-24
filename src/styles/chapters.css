@@ -462,10 +462,6 @@ main {
   color: var(--stone-on-ink);
   background: var(--ink);
 }
-.site-footer a {
-  color: var(--paper-on-ink);
-  text-underline-offset: 2px;
-}
 .site-footer div {
   display: grid;
   gap: 4px;
