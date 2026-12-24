@@ -212,8 +212,11 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: calc(16px + env(safe-area-inset-top, 0px)) max(var(--margin), env(safe-area-inset-right, 0px)) 0 max(var(--margin), env(safe-area-inset-left, 0px));
+  padding: calc(16px + env(safe-area-inset-top, 0px)) max(var(--margin), env(safe-area-inset-right, 0px)) 12px max(var(--margin), env(safe-area-inset-left, 0px));
   pointer-events: none;
+}
+:root[data-current="close"] .site-header {
+  background: var(--ink);
 }
 .lockup,
 .site-nav {

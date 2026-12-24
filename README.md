@@ -31,7 +31,10 @@ index.html                 all page copy, as real HTML (readable without 3D, by 
 public/
   favicon.svg              brand favicon (small cut of the Room)
   CNAME                    custom domain for GitHub Pages
-  sitemap.xml, robots.txt  for search engines (add new pages to the sitemap)
+  sitemap.xml, robots.txt  for search engines and AI crawlers (add new pages to the sitemap)
+  llms.txt, llms-full.txt  summaries for language models
+  index.md                 Markdown version of the home page
+  404.html                 branded not-found page for GitHub Pages
   og-image.jpg             link-preview image, 1200 x 630
   apple-touch-icon.png     home-screen icon
 src/
