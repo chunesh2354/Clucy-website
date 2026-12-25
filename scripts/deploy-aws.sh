@@ -2,11 +2,11 @@
 # Builds the site and publishes it to AWS: a private S3 bucket served through CloudFront over HTTPS.
 # Safe to run again: it creates what is missing and updates what exists.
 #
-#   AWS_PROFILE=csdv ./scripts/deploy-aws.sh
+#   ./scripts/deploy-aws.sh
 #
 # Settings (environment variables, with defaults):
 #   SITE_DOMAIN   clucy.si                 the public address
-#   SITE_BUCKET   clucy-website-csdv-in    S3 bucket that holds the files (private)
+#   SITE_BUCKET   clucy-website            S3 bucket that holds the files (private)
 #   SITE_REGION   ap-south-1               bucket region
 #   SKIP_BUILD    unset                    set to 1 to upload the existing dist/
 #
@@ -15,7 +15,7 @@
 set -euo pipefail
 
 SITE_DOMAIN="${SITE_DOMAIN:-clucy.si}"
-SITE_BUCKET="${SITE_BUCKET:-clucy-website-csdv-in}"
+SITE_BUCKET="${SITE_BUCKET:-clucy-website}"
 SITE_REGION="${SITE_REGION:-ap-south-1}"
 TAG="clucy-website"
 cd "$(dirname "$0")/.."

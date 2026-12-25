@@ -2,7 +2,7 @@
 
 > Clucy is a spatial intelligence startup in AEC (architecture, engineering and construction). It is building an AI design partner for architects that works beside Revit, Rhino, Grasshopper and Illustrator.
 
-- Website: https://clucy.si/ (previously clucy.csdv.in)
+- Website: https://clucy.si/
 - Category: spatial intelligence, AI in AEC, architecture software
 - For: architects and architecture practices
 - Status: working prototype for Windows; early access requests open soon
