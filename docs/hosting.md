@@ -11,8 +11,6 @@ One-time setup:
 3. In Spaceship, DNS for `clucy.si`, add four **A** records on `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a **CNAME**: name `www`, value `chunesh2354.github.io`.
 4. Back in **Settings → Pages**, set the custom domain to `clucy.si`; once the DNS check passes, tick **Enforce HTTPS**. `www.clucy.si` redirects to it.
 
-The old address, `clucy.csdv.in`, is served by the `clucy-redirect` repo, which forwards to `clucy.si`. Keep the `clucy` CNAME in GoDaddy (DNS for `csdv.in`) for as long as old links should work.
-
 ## Later: AWS
 
 When S3 is allowed in the AWS account, the site moves to a **private S3 bucket** through **CloudFront** with an HTTPS certificate from **ACM**, at `clucy.si`. DNS stays where the domain is managed (Spaceship).
@@ -25,7 +23,7 @@ visitor ── https://clucy.si ──> CloudFront (cache, HTTPS, security heade
 ### Deploy
 
 ```bash
-AWS_PROFILE=csdv ./scripts/deploy-aws.sh
+./scripts/deploy-aws.sh
 ```
 
 The script builds the site, creates the bucket, origin access control and distribution if they are missing, uploads `dist/`, and refreshes the CDN. Run it again after every change. Hashed files under `assets/` are cached for a year; `index.html` is always revalidated, so a new deploy shows up at once.
